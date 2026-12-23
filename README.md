@@ -26,6 +26,11 @@ CodeMentor reúne en un sitio 100% estático:
 - Metodología de enseñanza (contenido de archivo), autoevaluación de estudio, sección personal y blog técnico.
 - Formularios conectados a Formspree y enlaces directos a WhatsApp.
 
+### Recursos de cierre
+
+- **[ucab-inf-postmortem](https://jrgil20.github.io/ucab-inf-postmortem/)** ([repositorio](https://github.com/Jrgil20/ucab-inf-postmortem)): postmortem académico de Ingeniería Informática UCAB con histórico, programas oficiales por materia, planes de estudio, material de estudio e hitos. Está enlazado como recurso de cierre desde `/recursos`, el pie de página y la página UCAB de CodeMentor.
+- El repositorio del postmortem registra a CodeMentor como hito de cierre en la sección **Después de la carga** (`/#/cierre`).
+
 ## Tecnologías
 
 | Capa | Herramienta |

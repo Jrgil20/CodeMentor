@@ -2,6 +2,18 @@ import { Resource } from '../types';
 
 export const resources: Resource[] = [
   {
+    id: 13,
+    title: "Postmortem Académico UCAB (ucab-inf-postmortem)",
+    description: "Recurso de cierre de la carrera: histórico académico no oficial de Ingeniería Informática UCAB, programas oficiales por materia, planes de estudio, material de estudio, hitos y enlaces a proyectos y repositorios.",
+    category: "Archivo UCAB",
+    tag: ["proyecto", "plataforma"],
+    type: "project",
+    link: "https://jrgil20.github.io/ucab-inf-postmortem/",
+    githubLink: "https://github.com/Jrgil20/ucab-inf-postmortem",
+    image: "https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=600&q=80",
+    pinned: true
+  },
+  {
     id: 1,
     title: "Sistema de Bases de Datos UCAB (Proyecto Récord 20/20)",
     description: "Diseño e implementación integral de un sistema de bases de datos relacional robusto en la UCAB. Calificación final obtenida: 20 / 20. Incluye modelado E/R, normalización BCNF, consultas SQL complejas y lógica transaccional ACID.",

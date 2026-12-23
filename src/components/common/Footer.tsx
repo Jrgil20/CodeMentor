@@ -121,6 +121,16 @@ const Footer: React.FC = () => {
                   Prácticas Ciberseguridad
                 </a>
               </li>
+              <li>
+                <a
+                  href="https://jrgil20.github.io/ucab-inf-postmortem/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-sm font-semibold text-blue-600 hover:underline dark:text-blue-400 transition-colors"
+                >
+                  Postmortem Académico UCAB (cierre)
+                </a>
+              </li>
             </ul>
           </div>
 

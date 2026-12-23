@@ -133,6 +133,18 @@ const UcabLandingPage: React.FC = () => {
                 </span>
               ))}
             </div>
+
+            <div className="mt-5 pt-4 border-t border-gray-200 dark:border-gray-700">
+              <a
+                href="https://jrgil20.github.io/ucab-inf-postmortem/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-blue-600 dark:text-blue-400 hover:underline"
+              >
+                <Archive size={15} />
+                Recurso de cierre: Postmortem Académico UCAB (histórico, programas y material de estudio) →
+              </a>
+            </div>
           </div>
         </div>
       </section>
