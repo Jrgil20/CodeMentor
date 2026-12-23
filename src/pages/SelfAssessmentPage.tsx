@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Helmet } from 'react-helmet-async';
 import { motion } from 'framer-motion';
-import { ArrowRight, CheckCircle, HelpCircle, BookOpen, Calendar, Sparkles, UserCheck } from 'lucide-react';
+import { ArrowRight, CheckCircle, HelpCircle, BookOpen, Sparkles, Users } from 'lucide-react';
 import { questions } from '../data/questions';
 import Section from '../components/common/Section';
 import Button from '../components/common/Button';
@@ -53,14 +53,14 @@ const SelfAssessmentPage: React.FC = () => {
         <title>Autoevaluación | CodeMentor</title>
         <meta
           name="description"
-          content="Realiza nuestra autoevaluación guiada para descubrir la mejor ruta de estudio: autoaprendizaje en solitario con recursos o una clase de asesoría gratuita personalizada."
+          content="Realiza nuestra autoevaluación guiada para descubrir la mejor ruta de estudio: autoaprendizaje en solitario con recursos o talleres gratuitos para grupos."
         />
       </Helmet>
 
       <div className="pt-20">
         <Section
           title="Autoevaluación de Estudio"
-          subtitle="Responde estas breves preguntas para recomendarte la mejor ruta: aprendizaje autónomo con recursos o una clase de asesoría gratuita de orientación."
+          subtitle="Responde estas breves preguntas para recomendarte la mejor ruta: aprendizaje autónomo con recursos o talleres gratuitos para grupos."
           centered
           background="light"
         >
@@ -175,7 +175,7 @@ const SelfAssessmentPage: React.FC = () => {
                     Tu Plan de Estudio Personalizado
                   </h3>
                   <p className="text-blue-100 max-w-2xl text-sm md:text-base">
-                    Analizamos tu situación actual. A continuación te presentamos las dos alternativas diseñadas para ti: aprender de forma autónoma con nuestros recursos o agendar una clase de asesoría gratuita.
+                    Analizamos tu situación actual. A continuación te presentamos las dos alternativas vigentes: aprender de forma autónoma con nuestros recursos o participar en talleres gratuitos para grupos.
                   </p>
                 </div>
 
@@ -240,7 +240,7 @@ const SelfAssessmentPage: React.FC = () => {
                       </Button>
                     </div>
 
-                    {/* Tarjeta 2: Clase de Asesoría Gratuita */}
+                    {/* Tarjeta 2: Talleres gratuitos para grupos */}
                     <div
                       className={`relative flex flex-col justify-between p-6 rounded-xl border transition-all ${
                         !isSelfStudyRecommended
@@ -257,45 +257,45 @@ const SelfAssessmentPage: React.FC = () => {
                       <div>
                         <div className="flex items-center mb-4">
                           <div className="w-10 h-10 rounded-lg bg-purple-100 dark:bg-purple-900/50 text-purple-600 dark:text-purple-400 flex items-center justify-center mr-3">
-                            <UserCheck size={22} />
+                            <Users size={22} />
                           </div>
                           <div>
                             <h4 className="text-lg font-bold text-gray-900 dark:text-white">
-                              Clase de Asesoría Gratuita
+                              Talleres Gratuitos para Grupos
                             </h4>
                             <span className="text-xs text-purple-600 dark:text-purple-400 font-medium">
-                              Guianza 1 a 1 y Diagnóstico
+                              Programación Competitiva y Git & GitHub
                             </span>
                           </div>
                         </div>
 
                         <p className="text-gray-600 dark:text-gray-300 text-sm mb-4">
-                          Recomendada especialmente si estás repitiendo la materia, tienes dudas prácticas/teóricas específicas o necesitas un plan guiado.
+                          Las tutorías personalizadas finalizaron. Los talleres grupales son la única oferta vigente y requieren solicitarse con mucha antelación.
                         </p>
 
                         <ul className="space-y-2 mb-6 text-sm text-gray-700 dark:text-gray-300">
                           <li className="flex items-start">
                             <CheckCircle size={16} className="text-purple-500 mr-2 mt-0.5 shrink-0" />
-                            <span>Sesión gratuita personalizada con un tutor.</span>
+                            <span>Taller gratuito exclusivo para grupos o equipos constituidos.</span>
                           </li>
                           <li className="flex items-start">
                             <CheckCircle size={16} className="text-purple-500 mr-2 mt-0.5 shrink-0" />
-                            <span>Revisión de trabas en código, lógica o teoría.</span>
+                            <span>Programación Competitiva (ICPC, RPC & Codeforces) o Git & GitHub (30 min).</span>
                           </li>
                           <li className="flex items-start">
                             <CheckCircle size={16} className="text-purple-500 mr-2 mt-0.5 shrink-0" />
-                            <span>Diseño de plan para continuar tu estudio autónomo.</span>
+                            <span>Agenda sujeta a disponibilidad y solicitud con mucha antelación.</span>
                           </li>
                         </ul>
                       </div>
 
                       <Button
-                        to="/contacto"
+                        to="/ucab"
                         variant={!isSelfStudyRecommended ? 'primary' : 'outline'}
                         className="w-full justify-center"
                       >
-                        <Calendar size={18} className="mr-2" />
-                        Solicitar Asesoría Gratuita
+                        <Users size={18} className="mr-2" />
+                        Ver talleres grupales
                       </Button>
                     </div>
                   </div>

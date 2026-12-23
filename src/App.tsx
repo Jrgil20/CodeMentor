@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react';
+import { useEffect } from 'react';
 import { BrowserRouter as Router, Route, Routes } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
 import Header from './components/common/Header';
@@ -23,11 +23,13 @@ function App() {
     }
   }, []);
 
+  const basename = import.meta.env.BASE_URL.replace(/\/$/, '') || undefined;
+
   return (
-    <Router>
+    <Router basename={basename}>
       <Helmet>
-        <title>CodeMentor - Aprende a programar con un mentor experto</title>
-        <meta name="description" content="Clases personalizadas de programación con enfoque práctico en algoritmos, estructuras de datos y desarrollo web moderno." />
+        <title>CodeMentor — Archivo de tutorías UCAB, recursos y proyectos</title>
+        <meta name="description" content="CodeMentor cerró su etapa de tutorías personalizadas al completar la carga académica. El sitio queda como archivo de recursos, proyectos y reseñas verificadas. Talleres gratuitos para grupos con solicitud anticipada." />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <meta name="theme-color" content="#3B82F6" />
       </Helmet>

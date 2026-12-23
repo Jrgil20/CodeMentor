@@ -10,8 +10,8 @@ const HomePage: React.FC = () => {
   return (
     <>
       <Helmet>
-        <title>CodeMentor - Tutorías UCAB para Ingeniería Informática</title>
-        <meta name="description" content="Tutorías universitarias especializadas para estudiantes de Ingeniería Informática de la UCAB en Estructura de Datos, Bases de Datos, POO y Desarrollo de Software. Preparación para parciales y proyectos." />
+        <title>CodeMentor — Archivo de tutorías UCAB, recursos y proyectos</title>
+        <meta name="description" content="CodeMentor cerró su etapa de tutorías personalizadas al completar la carga académica. El sitio queda como archivo de recursos, proyectos y reseñas verificadas. Talleres gratuitos para grupos con solicitud anticipada." />
       </Helmet>
 
       <Hero />

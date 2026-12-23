@@ -30,3 +30,12 @@ export const TRANSPARENCY_POLICY = {
   statement: "Las opiniones publicadas aquí son 100% reales y sin ningún tipo de filtro ni censura. La única condición para ser publicada es que el estudiante haya cursado efectivamente clases conmigo en la UCAB, lo cual es verificado contra el registro de clases impartidas.",
   formspreeEndpoint: CONTACT_CONFIG.formspreeEndpoint
 };
+
+export const PENDING_REVIEWS = [
+  {
+    id: 'bd-extra-students',
+    subject: 'Bases de Datos',
+    headline: 'Tuve 2 alumnos más de Bases de Datos y les fue muy bien',
+    detail: 'Sus reseñas se publicarán pronto en esta sección, una vez que las compartan y sean verificadas.',
+  }
+];

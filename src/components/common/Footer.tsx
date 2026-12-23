@@ -16,7 +16,7 @@ const Footer: React.FC = () => {
               <span className="font-bold text-lg text-gray-900 dark:text-white">CodeMentor</span>
             </Link>
             <p className="text-sm text-gray-600 dark:text-gray-400 mb-4 leading-relaxed">
-              Tutorías especializadas para la UCAB y formación práctica en desarrollo de software con criterio de ingeniería.
+              Archivo de la etapa de tutorías UCAB, recursos de estudio y proyectos de ingeniería de software. Los talleres gratuitos para grupos siguen vigentes con solicitud anticipada.
             </p>
             <div className="flex space-x-4">
               <a
@@ -57,7 +57,7 @@ const Footer: React.FC = () => {
               </li>
               <li>
                 <Link to="/ucab" className="text-sm font-medium text-blue-600 hover:underline dark:text-blue-400 transition-colors">
-                  Tutorías UCAB
+                  UCAB (archivo y talleres)
                 </Link>
               </li>
               <li>
@@ -139,7 +139,7 @@ const Footer: React.FC = () => {
               </li>
               <li>
                 <Link to="/calendario" className="text-sm text-gray-600 hover:text-blue-600 dark:text-gray-400 dark:hover:text-blue-400 transition-colors">
-                  Solicitar Horario
+                  Talleres gratuitos para grupos
                 </Link>
               </li>
               <li>
@@ -154,7 +154,7 @@ const Footer: React.FC = () => {
         <div className="mt-12 pt-8 border-t border-gray-200 dark:border-gray-800">
           <div className="flex flex-col md:flex-row justify-between items-center text-xs text-gray-500 dark:text-gray-400">
             <p>
-              © {currentYear} CodeMentor • Tutorías UCAB y Desarrollo de Software.
+              © {currentYear} CodeMentor • Archivo de tutorías UCAB y Desarrollo de Software.
             </p>
             <p className="mt-2 md:mt-0">
               Desarrollado con React, TypeScript y Tailwind CSS

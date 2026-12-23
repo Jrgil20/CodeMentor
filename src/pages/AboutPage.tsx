@@ -64,11 +64,6 @@ const AboutPage: React.FC = () => {
       ]
     },
     {
-      title: "IBM Z Student Ambassador",
-      organization: "IBM (2025-2026)",
-      description: "Capacitador y embajador estudiantil en computación empresarial, COBOL y Python en entornos de mainframe z/OS."
-    },
-    {
       title: "Lead Organizer — GitHub Copilot Dev Days",
       organization: "GitHub Community (2026)",
       description: "Coordinación técnica, diseño de actividades prácticas de ingeniería de software asistida por IA y evaluación de prompts."
@@ -136,7 +131,7 @@ const AboutPage: React.FC = () => {
                 </p>
 
                 <p className="text-sm md:text-base text-gray-300 leading-relaxed mb-6">
-                  Mi trayectoria técnica combina la rigurosidad del código de bajo y alto nivel con la resolución algorítmica bajo restricciones estrictas de tiempo y memoria. He representado a la UCAB en el Super Regional ICPC y obtenido podios en maratones de programación. Como tutor, enseño a pensar con criterio de ingeniería, sin atajos ni código a ciegas.
+                  Mi trayectoria técnica combina la rigurosidad del código de bajo y alto nivel con la resolución algorítmica bajo restricciones estrictas de tiempo y memoria. He representado a la UCAB en el Super Regional ICPC y obtenido podios en maratones de programación. Como tutor, mi enfoque fue enseñar a pensar con criterio de ingeniería, sin atajos ni código a ciegas.
                 </p>
 
                 {/* Enlaces de Contacto y Redes */}
@@ -189,7 +184,7 @@ const AboutPage: React.FC = () => {
                   <span className="font-semibold text-white">{STUDENT_INFO.degree} ({STUDENT_INFO.curriculumPlan})</span>
                 </div>
                 <div>
-                  <span className="text-gray-400 block mb-0.5">Especialidad en Tutorías:</span>
+                  <span className="text-gray-400 block mb-0.5">Especialidad (etapa de tutorías):</span>
                   <span className="font-semibold text-blue-400">Algoritmos, Estructura de Datos, Bases de Datos, Dev Software</span>
                 </div>
                 <div>
@@ -435,17 +430,17 @@ const AboutPage: React.FC = () => {
                   Compromiso Pedagógico
                 </div>
                 <p className="text-xs text-gray-600 dark:text-gray-300 leading-relaxed">
-                  En mis tutorías combino la exigencia metodológica de la UCAB con casos prácticos reales para asegurar que domines la lógica y los parciales sin memorizar soluciones.
+                  Durante mi etapa de tutorías combiné la exigencia metodológica de la UCAB con casos prácticos reales para asegurar que dominaras la lógica y los parciales sin memorizar soluciones.
                 </p>
               </div>
             </div>
 
           </div>
 
-          {/* CTA hacia Tutorías */}
+          {/* CTA hacia el archivo UCAB */}
           <div className="mt-12 text-center">
             <Button to="/ucab" variant="primary" size="lg">
-              Ver tutorías para la UCAB
+              Ver etapa UCAB (archivo y talleres)
             </Button>
           </div>
         </Section>

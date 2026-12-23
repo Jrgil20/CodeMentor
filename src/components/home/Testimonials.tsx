@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { ChevronLeft, ChevronRight, Quote, CheckCircle2, ShieldCheck, Send, MessageSquare } from 'lucide-react';
-import { testimonials, TRANSPARENCY_POLICY } from '../../data/testimonials';
+import { testimonials, PENDING_REVIEWS, TRANSPARENCY_POLICY } from '../../data/testimonials';
 
 const Testimonials: React.FC = () => {
   const [activeIndex, setActiveIndex] = useState(0);
@@ -185,6 +185,29 @@ const Testimonials: React.FC = () => {
             </div>
           </div>
         ) : null}
+
+        {/* Resultados recientes pendientes de reseña */}
+        {PENDING_REVIEWS.length > 0 && (
+          <div className="max-w-2xl mx-auto mb-6 space-y-4">
+            {PENDING_REVIEWS.map((note) => (
+              <div
+                key={note.id}
+                className="bg-white dark:bg-gray-900/70 rounded-2xl p-5 border border-blue-200 dark:border-blue-900/60 shadow-sm text-center"
+              >
+                <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-blue-100 text-blue-800 dark:bg-blue-950/60 dark:text-blue-300 mb-2">
+                  <ShieldCheck size={12} />
+                  Último grupo acompañado · {note.subject}
+                </div>
+                <h4 className="text-sm md:text-base font-bold text-gray-900 dark:text-white mb-1">
+                  {note.headline}
+                </h4>
+                <p className="text-xs text-gray-600 dark:text-gray-400 max-w-md mx-auto">
+                  {note.detail}
+                </p>
+              </div>
+            ))}
+          </div>
+        )}
 
         {/* Llamado a Ex-Alumnos y Próximas Reseñas */}
         {testimonials.length > 0 && !showReviewForm && (

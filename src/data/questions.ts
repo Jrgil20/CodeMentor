@@ -43,7 +43,7 @@ export const questions: Question[] = [
     question: "¿Qué tipo de apoyo inmediato buscas para tu situación actual?",
     options: [
       { text: "Recursos y guías de libre acceso para aprender a mi propio ritmo", value: 1, key: "resources" },
-      { text: "Una clase de asesoría gratuita para organizar mi plan de estudio e independizarme", value: 3, key: "advisory" },
+      { text: "Un taller gratuito para grupos (Programación Competitiva o Git & GitHub)", value: 3, key: "advisory" },
       { text: "Preparación intensiva para parciales, proyectos y entregas específicas", value: 4, key: "intensive" }
     ]
   }

@@ -52,7 +52,7 @@ export const resources: Resource[] = [
     tag: "lab",
     type: "lab",
     link: "https://github.com/Jrgil20/Asesorias_Estructuta-de-Datos",
-    image: "https://images.unsplash.com/photo-1516116211227-bbc141e57c66?auto=format&fit=crop&w=600&q=80",
+    image: "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=600&q=80",
     pinned: true
   },
   {
